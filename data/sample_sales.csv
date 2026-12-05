@@ -1,0 +1,25 @@
+Date,Category,Product,Region,Units_Sold,Revenue,Profit
+2026-01-03,Electronics,Headphones,North,12,3600,720
+2026-01-08,Clothing,T-Shirt,South,25,2500,625
+2026-01-12,Home,Desk Lamp,East,10,1800,360
+2026-01-17,Electronics,Keyboard,West,15,4500,1125
+2026-02-02,Clothing,Hoodie,North,14,4200,1050
+2026-02-07,Home,Chair,South,8,6400,1280
+2026-02-13,Electronics,Mouse,East,30,3000,900
+2026-02-19,Clothing,Jeans,West,11,5500,1100
+2026-03-04,Home,Bookshelf,North,5,7500,1500
+2026-03-09,Electronics,Monitor,South,6,12000,2400
+2026-03-15,Clothing,Jacket,East,7,7000,1400
+2026-03-21,Home,Table,West,4,8000,1600
+2026-04-05,Electronics,Headphones,North,18,5400,1080
+2026-04-11,Clothing,T-Shirt,South,32,3200,800
+2026-04-16,Home,Desk Lamp,East,13,2340,468
+2026-04-23,Electronics,Keyboard,West,20,6000,1500
+2026-05-02,Clothing,Hoodie,North,17,5100,1275
+2026-05-08,Home,Chair,South,9,7200,1440
+2026-05-14,Electronics,Mouse,East,28,2800,840
+2026-05-20,Clothing,Jeans,West,13,6500,1300
+2026-06-03,Home,Bookshelf,North,6,9000,1800
+2026-06-09,Electronics,Monitor,South,8,16000,3200
+2026-06-15,Clothing,Jacket,East,9,9000,1800
+2026-06-22,Home,Table,West,5,10000,2000
